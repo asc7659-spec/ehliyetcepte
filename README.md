@@ -1,6 +1,6 @@
-# Ehliyet Cepte — gizlilik politikası
+# Ehliyet Asistanım — gizlilik politikası
 
-Bu depo yalnızca Ehliyet Cepte Android uygulamasının herkese açık gizlilik
+Bu depo yalnızca Ehliyet Asistanım Android uygulamasının herkese açık gizlilik
 politikasını yayımlar (GitHub Pages).
 
 - Sayfa: `gizlilik-politikasi.html`
